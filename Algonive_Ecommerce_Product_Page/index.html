@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanSmile™ Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            UrbanSmile™
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="cart.html">
+                Cart (<span id="cart-count">0</span>)
+            </a>
+        </nav>
+
+    </header>
+
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+
+        <div class="hero-content">
+
+            <h1>
+                WEAR YOUR MOOD
+            </h1>
+
+            <p>
+                Premium Streetwear Collection for Modern Fashion
+            </p>
+
+            <a href="#shop" class="hero-btn">
+                Shop Now
+            </a>
+
+        </div>
+
+        <img
+            src="Assets/hero-banner.jpg"
+            alt="UrbanSmile Hero Banner"
+        >
+
+    </section>
+
+
+
+    <!-- PRODUCT SECTION -->
+    <section id="shop">
+
+        <div class="product-container">
+
+            <!-- PRODUCT GALLERY -->
+            <div class="product-gallery">
+
+                <img
+                    id="main-image"
+                    src="Assets/orange-front.jpg"
+                    alt="Main Product Image"
+                >
+
+                <div class="thumbnail-container">
+
+                    <img
+                        src="Assets/orange-front.jpg"
+                        class="thumb active"
+                        alt="Orange Front View"
+                    >
+
+                    <img
+                        src="Assets/orange-back.jpg"
+                        class="thumb"
+                        alt="Orange Back View"
+                    >
+
+                    <img
+                        src="Assets/orange-side.jpg"
+                        class="thumb"
+                        alt="Orange Side View"
+                    >
+
+                    <img
+                        src="Assets/orange-detail.jpg"
+                        class="thumb"
+                        alt="Orange Detail View"
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT DETAILS -->
+            <div class="product-details">
+
+                <p class="brand">
+                    UrbanSmile™ Exclusive
+                </p>
+
+                <h1>
+                    Smiley Streetwear Oversized Tee
+                </h1>
+
+                <p class="price">
+                    ₹999
+                    <span>₹1499</span>
+                </p>
+
+                <p class="description">
+                    Premium oversized streetwear tee crafted with breathable cotton blend fabric
+                    and iconic smiley graphics.
+                </p>
+
+
+
+                <!-- COLOR OPTIONS -->
+                <div class="option-group">
+
+                    <h3>Choose Color</h3>
+
+                    <div class="color-options">
+                        <button class="color-btn orange active"></button>
+                        <button class="color-btn white"></button>
+                        <button class="color-btn blue"></button>
+                    </div>
+
+                </div>
+
+
+
+                <!-- SIZE OPTIONS -->
+                <div class="option-group">
+
+                    <h3>Select Size</h3>
+
+                    <div class="size-options">
+                        <button class="size-btn active">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                    </div>
+
+                </div>
+
+
+
+                <!-- QUANTITY -->
+                <div class="option-group">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        value="1"
+                        min="1"
+                    >
+
+                </div>
+
+
+
+                <!-- BUTTONS -->
+                <div class="button-group">
+
+                    <button class="cart-btn">
+                        Add to Cart
+                    </button>
+
+                    <button class="buy-btn">
+                        Buy Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PRODUCT DESCRIPTION -->
+    <section class="description-section">
+
+        <h2>
+            Product Description
+        </h2>
+
+        <div class="description-box">
+
+            <p>
+                Upgrade your everyday streetwear with the UrbanSmile™ Smiley Oversized Tee —
+                crafted for premium comfort, bold style, and lasting durability.
+            </p>
+
+            <ul>
+                <li>✔ Premium Cotton Blend Fabric</li>
+                <li>✔ Oversized Streetwear Fit</li>
+                <li>✔ High-Quality Printed Graphics</li>
+                <li>✔ Breathable & Skin-Friendly Material</li>
+                <li>✔ Durable Stitching for Long-Term Use</li>
+                <li>✔ Available in Multiple Colors</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- RELATED PRODUCTS -->
+    <section
+        class="reviews-section"
+        id="collections"
+    >
+
+        <h2>
+            Related Products
+        </h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                <img src="Assets/white-front.jpg" alt="White Tee">
+                <p>Minimal White Tee</p>
+            </div>
+
+            <div class="review-card">
+                <img src="Assets/blue-front.jpg" alt="Blue Tee">
+                <p>Classic Blue Tee</p>
+            </div>
+
+            <div class="review-card">
+                <img src="Assets/orange-front.jpg" alt="Orange Tee">
+                <p>Smiley Orange Tee</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CUSTOMER REVIEWS -->
+    <section
+        class="reviews-section"
+        id="reviews"
+    >
+
+        <h2>
+            Customer Reviews
+        </h2>
+
+        <div
+            class="review-container"
+            id="review-container"
+        >
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐⭐</h4>
+                <p>Amazing quality and premium fabric.</p>
+                <span>- Rahul</span>
+            </div>
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐⭐</h4>
+                <p>Looks super stylish and fit is perfect.</p>
+                <span>- Priya</span>
+            </div>
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐</h4>
+                <p>Very comfortable oversized tee.</p>
+                <span>- Arjun</span>
+            </div>
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐⭐</h4>
+                <p>The smiley print quality is excellent.</p>
+                <span>- Sneha</span>
+            </div>
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐</h4>
+                <p>Packaging and delivery was premium.</p>
+                <span>- Karan</span>
+            </div>
+
+            <div class="review-card">
+                <h4>⭐⭐⭐⭐⭐</h4>
+                <p>Bought all 3 colors. Loved them!</p>
+                <span>- Meera</span>
+            </div>
+
+        </div>
+
+
+
+        <!-- REVIEW FORM -->
+        <div class="review-form-box">
+
+            <h3>
+                Write a Review
+            </h3>
+
+            <input
+                type="text"
+                id="review-name"
+                placeholder="Your Name"
+            >
+
+            <select id="review-rating">
+                <option value="⭐⭐⭐⭐⭐">5 Stars</option>
+                <option value="⭐⭐⭐⭐">4 Stars</option>
+                <option value="⭐⭐⭐">3 Stars</option>
+            </select>
+
+            <textarea
+                id="review-text"
+                placeholder="Share your experience..."
+            ></textarea>
+
+            <button id="submit-review">
+                Submit Review
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="contact-footer">
+
+        <h2>
+            Contact Us
+        </h2>
+
+        <p>Email: support@urbansmile.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Instagram: @urbansmilewear</p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
